@@ -140,4 +140,4 @@ Current milestone: continuous deployment
 v0.2.0
 
 
-Future versions will represent meaningful increments in the API's development.
+Future versions will represent meaningful increments in the API's development in features.
